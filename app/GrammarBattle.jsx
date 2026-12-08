@@ -447,7 +447,16 @@ export default function GrammarBattle() {
         <span className="title">Grammar Battle</span>
         <span className="mono muted mid">Human vs machine · English grammar</span>
         <span className="mono muted">
-          {screen === "game" ? `Question ${pad(roundNo)} / ${ROUNDS}` : "SystemOne models"}
+          {screen === "game" ? `Question ${pad(roundNo)} / ${ROUNDS}` : (
+            <a
+              className="systemone-link"
+              href="https://systemonemodels.ai/system-one-models"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              SystemOne models
+            </a>
+          )}
         </span>
       </header>
 
@@ -666,6 +675,10 @@ export default function GrammarBattle() {
           </aside>
         </main>
       )}
+
+      <footer className="site-footer">
+        Built with 🎀 by <strong>Sudikshya Dhakal</strong> · Horizon EBS Kapilvastu
+      </footer>
 
       <div className={"toast" + (toast ? " show" : "")} role="status">{toast}</div>
     </div>
